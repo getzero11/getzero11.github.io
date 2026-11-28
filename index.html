@@ -212,6 +212,9 @@ h1 {
 .certificate { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
 .certificate img { display: block; width: min(100%, 260px); height: auto; border: 1px solid var(--line); border-radius: 3px; }
 .certificate figcaption { margin-top: 8px; color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.5; }
+.shot { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 3px; }
+.shot figcaption { margin-top: 8px; color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.5; }
 
 .todo { color: var(--gold); background: var(--gold-soft); border-bottom: 1px dashed var(--gold); padding: 0 3px; font-family: var(--mono); font-size: 0.82em; letter-spacing: 0.02em; white-space: nowrap; }
 
@@ -390,6 +393,10 @@ h1 {
             </div>
             <h3>Healthcare Research Agent</h3>
             <p class="project-desc">Brief in, report out: market sizing, competitive analysis and forecasts, with generated infographics, PDF assembly, email delivery and Google Drive storage. Next.js 14 front end, n8n and DeepSeek behind it.</p>
+            <figure class="shot">
+              <img src="assets/shot-healthcare-research-agent.webp" alt="Healthcare Research Agent landing page with the brief input and Generate Market Research Report button" loading="lazy" width="1200" height="750">
+              <figcaption>Live deployment : brief input</figcaption>
+            </figure>
             <p class="outcome"><span>Outcome</span>Automates the full desk-research-to-deliverable pipeline.</p>
             <ul class="tags"><li>Next.js 14</li><li>TypeScript</li><li>Tailwind</li><li>n8n</li><li>DeepSeek</li><li>Puppeteer</li><li>Vercel</li></ul>
           </article>
@@ -404,6 +411,10 @@ h1 {
             </div>
             <h3>Cure Cancer AI Dashboard</h3>
             <p class="project-desc">Oncology signals across PubMed, FDA and ClinicalTrials.gov, with cancer-type and cross-source filters. The Cure Cancer AI Dashboard was submitted for the Omnirush Agentic Buildathon 2026 and received a certificate of participation.</p>
+            <figure class="shot">
+              <img src="assets/shot-cure-cancer-ai-dashboard.webp" alt="Cure Cancer AI Dashboard homepage showing oncology signal lanes, trials in motion and recent approvals" loading="lazy" width="1200" height="750">
+              <figcaption>Live deployment : signal board</figcaption>
+            </figure>
             <figure class="certificate">
               <img src="assets/omnirush-buildathon-2026.jpg" alt="Omnirush Agentic Buildathon 2026 certificate of participation for the Cure Cancer AI Dashboard">
               <figcaption>Omnirush Agentic Buildathon 2026 : certificate of participation</figcaption>
@@ -415,10 +426,17 @@ h1 {
           <article class="project reveal">
             <div class="project-top">
               <span class="idx">04</span>
-              <a class="project-link" href="https://github.com/getzero11/sec-company-report-generator" target="_blank" rel="noopener">GitHub ↗</a>
+              <span class="project-links">
+                <a class="project-link" href="https://sec-company-report-generator.vercel.app/" target="_blank" rel="noopener">Live ↗</a>
+                <a class="project-link" href="https://github.com/getzero11/sec-company-report-generator" target="_blank" rel="noopener">GitHub ↗</a>
+              </span>
             </div>
             <h3>SEC Company Report Generator</h3>
             <p class="project-desc">Give it a ticker, company name or CIK and it produces a 10-K analysis: revenue history, ratios, segment and geographic splits, clinical and FDA context, analyst estimates and news : as Markdown or a formatted Word report.</p>
+            <figure class="shot">
+              <img src="assets/shot-sec-company-report-generator.webp" alt="SEC 10-K Report Generator form with ticker, company and CIK inputs plus the generate button" loading="lazy" width="1200" height="750">
+              <figcaption>Live deployment : report request form</figcaption>
+            </figure>
             <p class="outcome"><span>Outcome</span>Board-ready company reports from a single command.</p>
             <ul class="tags"><li>Python</li><li>SEC EDGAR</li><li>FMP</li><li>MCP</li><li>ClinicalTrials.gov</li><li>DOCX</li></ul>
           </article>
@@ -430,6 +448,10 @@ h1 {
             </div>
             <h3>Healthcare Market Dashboard</h3>
             <p class="project-desc">A WordPress plugin that embeds AI-generated market dashboards inside client sites: Chart.js visualisations, 2023–2033 forecasts, and PDF, Excel and PNG export through a shortcode.</p>
+            <figure class="shot">
+              <img src="assets/shot-healthcare-market-dashboard.webp" alt="Healthcare Market Dashboard rendering a Global Digital Therapeutics Market report with a forecast chart" loading="lazy" width="1200" height="750">
+              <figcaption>Rendered dashboard : Global Digital Therapeutics Market</figcaption>
+            </figure>
             <p class="outcome"><span>Outcome</span>Puts research dashboards on client websites without a separate app.</p>
             <ul class="tags"><li>PHP</li><li>WordPress</li><li>n8n</li><li>DeepSeek</li><li>Chart.js</li><li>Export tools</li></ul>
           </article>
